@@ -15,7 +15,7 @@ Falls deine Antwort auf eine dieser Fragen "ja" war, dann ist das Media-Copytool
 - Möglichkeit, Unterordner und Datebenennung nach Datum und Uhrzeit vorzunehmen.
 - Du willst nicht jedes mal händisch prüfen, welche Dateien du bereits übertragen hast? Media-Copytool kann dafür eine History-Datei anlegen, die das für dich übernimmt.
   - Falls du das nicht willst, kann es außerdem das Zielverzeichnis nach bereits vorhandenen Dateien durchsuchen!
-- Überschreibt niemals Dateien! _(Eine Option dafür überlege ich aber gerade...)_
+- Überschreibt niemals Dateien! (Außer man will das explizit.)
 - Du hast verschiedene Aufgaben für das Media-Copytool und willst nicht immer alles händisch einstellen? Keine Sorge - Presets können schnell und einfach erstellt und geladen werden!
 - Du musst ein paar TB an Daten kopieren und willst die Energieeinstellungen deines Computers nicht ändern? Keine Sorge, auch dafür hat Media-Copytool eine Lösung und verhindert einen eventuellen Standby bis alles abgeschlossen ist!
 
