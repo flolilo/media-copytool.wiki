@@ -1,5 +1,5 @@
 ## :uk: Welcome to the Media-Copytool wiki! :uk:
- Chose one of the pages with to your right.
+ Choose one of the pages with to your right.
 
 ## :de: Willkommen in der Media-Copytool wiki! :de:
  Die Unterpunkte können rechts ausgewählt werden.
