@@ -3,7 +3,7 @@
 - Don't launch the script directly, but open a PowerShell-Console, `cd` (or `Set-Location`) to the script's folder and then start it by calling it - this way, it can't close before you can read the error message.
 - Check if PowerShell's `Set-ExecutionPolicy` [is set correctly](https://superuser.com/a/106363/703240),
     - Run PowerShell as administrator, type `Set-ExecutionPolicy RemoteSigned`.
-- Check if all [prerequisites](https://github.com/flolilo/media-copytool/wiki/ENG-2.-Installation#prerequisites) are met.
+- Check if [all prerequisites](https://github.com/flolilo/media-copytool/wiki/ENG-2.-Installation#prerequisites) are met.
 - Perhaps don't place the script on the root of `C:\` ;-)
 - Unfortunately, it is still recommended to avoid brackets `[ ]`, `$`, and backticks ` `` ` in all file names and directories for the script to run. It should check for brackets and throw an error if it encounters some.
 
