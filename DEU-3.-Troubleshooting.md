@@ -3,7 +3,7 @@
 - Skript nicht direkt starten, sondern eine PowerShell-Konsole öffnen, mit `cd` (oder `Set-Location`) zum Ordner des Skripts navigieren und es dann von dort aufrufen: so kann sich das Fenster nicht schließen, bevor man die Fehlermeldung gesehen hat.
 - Überprüfen, ob PowerShells `Set-ExecutionPolicy` [korrekt gesetzt ist](https://superuser.com/a/106363/703240),
     - PowerShell als Administrator starten, `Set-ExecutionPolicy RemoteSigned` eingeben.
-- Überprüfen, ob die Voraussetzungen alle eingehalten wurden.
+- Überprüfen, ob [alle Voraussetzungen](https://github.com/flolilo/media-copytool/wiki/DEU-2.-Installation#voraussetzungen) eingehalten wurden.
 - Das Skript nicht im Basisverzeichnis von `C:\` ablegen. ;-)
 - Wurden eckige Klammern `[ ]` verwendet? Lt. Tests sollten sie funktionieren, Fehlfunktionen kann ich aber noch nicht mit absoluter Sicherheit ausschließen.
 
