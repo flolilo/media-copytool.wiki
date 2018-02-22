@@ -4,7 +4,7 @@ Media-Copytool ist ein PowerShell-Skript - Das macht es sehr einfach zu installi
 - Windows >= XP (Robocopy und Xcopy werden benötigt)
     - Für Windows XP wird das [Windows Server 2003 Resource Kit Tools](https://www.microsoft.com/de-de/download/details.aspx?id=17657) benötigt, um Robocopy zu installieren. Ab Vista ist es sowieso enthalten.
     - Ich bin nicht sicher, ob PowerShell >= Version 3 auf/von WinXP unterstützt wird. Wenn nicht wird das Skript wohl auch nicht auf WinXP laufen.
-- [PowerShell >= Version 3](https://www.microsoft.com/en-us/download/details.aspx?id=50395)
+- [PowerShell >= Version 3](https://www.microsoft.com/en-us/download/details.aspx?id=54616)
 - Für die graphische Oberfläche (GUI): [.NET Framework >= 4.6](https://www.microsoft.com/de-DE/download/details.aspx?id=55170)
 - Seit v0.6: [PoshRSJob](https://github.com/proxb/PoshRSJob); damit werden die Hash-Berechnungen beschleunigt.
     - Die alte Version ohne PoshRSJob ist in der [ST-branch](https://github.com/flolilo/media-copytool/archive/0.5---without-RSJob.zip) und bekommt Updates, solange der Code dem der master-branch ähnlich genug ist. (Kein Versprechen!)
