@@ -7,8 +7,8 @@ Media-Copytool ist ein PowerShell-Skript - Das macht es sehr einfach zu installi
 - [PowerShell >= Version 3](https://www.microsoft.com/en-us/download/details.aspx?id=54616)
 - Für die graphische Oberfläche (GUI): [.NET Framework >= 4.6](https://www.microsoft.com/de-DE/download/details.aspx?id=55170)
 - Seit v0.6: [PoshRSJob](https://github.com/proxb/PoshRSJob); damit werden die Hash-Berechnungen beschleunigt.
-    - Die alte Version ohne PoshRSJob ist in der [ST-branch](https://github.com/flolilo/media-copytool/archive/0.5---without-RSJob.zip) und bekommt Updates, solange der Code dem der master-branch ähnlich genug ist. (Kein Versprechen!)
-    - Um PoshRSJob zu installieren: PowerShell als Administrator starten und `Install-Module -Name PoshRSJob` eingeben.
+    - Globale Installation: PowerShell als Administrator starten und `Install-Module -Name PoshRSJob` eingeben.
+    - Lokale Installation: [PoshRSJobs aktuellsten Release](https://github.com/proxb/PoshRSJob/releases) als `.zip` herunterladen und im Verzeichnis des Skripts in folgenden Unterordnern extrahieren: `.\Modules\<VERSIONS.NUMMER>\`. Ist also der Pfad von `media_copytool.ps1` `C:\MC\media_copytool.ps` und die aktuellste Version von `PoshRSJob` `1.2.3.4`, so müssen sich `PoshRSJob.psm1` und die anderen Dateien und Ordner im Verzeichnis `C:\MC\Modules\1.2.3.4` befinden.
 - Für die Nutzung von `-ZipMirror`(.zip-Archiv im zweiten Ausgabepfad) wird [7-Zip](http://www.7-zip.org/) benötigt - das Skript durchsucht seinen eigenenPfad nach `7z.exe`, wenn sie dort nicht gefunden wird sucht es in den Standard-Installationspfaden (32bit und 64 bit) danach - eine vorhandene Installation genügt also.
 
 ## Installation:
