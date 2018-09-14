@@ -9,6 +9,7 @@ Media-Copytool is a PowerShell-script. That means that it is perfectly portable 
 - Since v0.6: [PoshRSJob](https://github.com/proxb/PoshRSJob) - it is used to speed up Hash-operations.
     - Global installation: open PowerShell as administrator and run `Install-Module -Name PoshRSJob`.
     - Local installation: Download [PoshRSJob's latest release](https://github.com/proxb/PoshRSJob/releases) as `.zip` and extract it inside the following folder structure in the same place as `media_copytool.ps1` lies: `.\Modules\PoshRSJob\<VERSION.NUMBER>\`. If `media_copytool.ps1`'s path is `C:\MC\media_copytool.ps` and `PoshRSJob`'s most recent version is `1.2.3.4`, then `PoshRSJob.psm1` and the other files and folders have to go into `C:\MC\Modules\PoshRSJob\1.2.3.4`.
+- Since 1.0.0: [PSAlphaFS](https://github.com/v2kiran/PSAlphaFS) - see PoshRSJob for installation instructions.
 - To use `-ZipMirror` (to create an archive in the additional output-path), [7-Zip](http://www.7-zip.org/) is needed. The script will look for `7z.exe` in its own path, but also in the usual installation folders of 7-Zip (both 32bit and 64bit). So a regular installation of 7-Zip will do.
 
 ## Installing the script:
