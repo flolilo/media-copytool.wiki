@@ -7,21 +7,21 @@ Have you ever thought that importing with Lightroom takes forever? Have you ever
 If you answered one (or more) of these with "yes", then Media-Copytool might be just the tool you are looking for. Just read on...
 
 ## Features:
-- Three different ways of starting and controlling the program: a **GUI**, an interactive CLI, and a way to start the script right away.
-- Copy files from A to B as fast as possible using Robocopy or Xcopy.
-  - Copy files to C, as well! (Even as 7z-archive!)
+- Two different ways of starting and controlling the program: a **GUI**, and a way to start the script right away.
+- Copy files from A to B as fast as possible using Robocopy and `Copy-LongItem`.
+  - Copy files to C, as well (Even as 7z-archive)!
 - Verify your files after copying them by getting their hashes; if something went wrong, the script will re-cop the file.
 - Choose the files you want to copy by their extensions (e.g. only JPEGs & RAWs).
 - Decide where and how your file will be saved with presets for subfolders and naming-schemes!
 - Don't want to check which files you already copied the last time? Media-Copytool can save a history-file for you to check that.
   - Or, if you don't want that, you can also let it check if files with the same properties are already in the destination path!
-- Won't overwrite existing files - ever! (Except if you aks for it explicitly.)
+- Won't overwrite existing files - ever! (Except if you ask for it explicitly.)
 - You need change your presets for some jobs? Don't worry, you can save and load them on-the-fly!
 - You have to copy a few TB over night and don't want to change your computer's power settings? No worry, Media-Copytool will prevent your computer from going into standby!
 
 ### And the best of all:
 - As much of the above as possible is multithreaded, and
-- all of the above is optional and can be chaned to fit your demands from within the GUI!
+- all of the above is optional and can be changed to fit your demands from within the GUI!
 
 
 ## Limitations:
