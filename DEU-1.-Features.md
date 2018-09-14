@@ -7,12 +7,12 @@ Dauert das Importieren der neuen Fotos mit Lightroom zu lange? Hat der Windows E
 Falls deine Antwort auf eine dieser Fragen "ja" war, dann ist das Media-Copytool vielleicht das Tool, nachdem du gesucht hast.
 
 ## Features:
-- Drei verschiedene Wege, das Programm zu starten und zu steuern: eine **GUI** (graphische Oberfläche), interaktive Konsolen-Eingabe und die Möglichkeit, das Programm direkt und unmittelbar zu starten.
-- Dateien schnellstmöglich von A nach B kopieren mit Robocopy und Xcopy.
-  - Natürlich auch nach C! (Wenn gewünscht sogar als 7z-Archiv!)
+- Zwei Wege, das Programm zu starten und zu steuern: eine **GUI** (graphische Oberfläche) und die Möglichkeit, das Programm direkt und unmittelbar zu starten.
+- Dateien schnellstmöglich von A nach B kopieren mit Robocopy und `Copy-LongItem`.
+  - Natürlich auch nach C (Wenn gewünscht sogar als 7z-Archiv)!
 - Die kopierten Dateien werden mittels Hash auf Fehler in der Übertragung überprüft; wenn tatsächlich was schief ging, dann kopiert das Programm die Dateien nochmal.
 - Wähle die zu kopierenden Dateien nach Dateiformat aus (z.B. nur JPEGs & RAWs).
-- Möglichkeit, Unterordner und Datebenennung nach Datum und Uhrzeit vorzunehmen.
+- Möglichkeit, Unterordner- und Dateienbenennung nach Datum und Uhrzeit vorzunehmen.
 - Du willst nicht jedes mal händisch prüfen, welche Dateien du bereits übertragen hast? Media-Copytool kann dafür eine History-Datei anlegen, die das für dich übernimmt.
   - Falls du das nicht willst, kann es außerdem das Zielverzeichnis nach bereits vorhandenen Dateien durchsuchen!
 - Überschreibt niemals Dateien! (Außer man will das explizit.)
